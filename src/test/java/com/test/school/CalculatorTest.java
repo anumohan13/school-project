@@ -12,7 +12,7 @@ public class CalculatorTest {
 
     @Test
     public void testAdd() {
-        assertEquals(5, calc.add(2, 3));
+        assertEquals(5, calc.add(2, 4));
     }
 
     @Test
